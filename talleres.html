@@ -181,8 +181,20 @@
                 <a href="mailto:iosihavilio@gmail.com?subject=Consulta%20sobre%20Taller%20Rico,%20Fresco..."><button class="consultar-btn">CONSULTAR</button></a>
             </div> -->
 </div>
-<h3 class="book-title">PASADO</h3>
+<h3 id="pasado" class="book-title">PASADO</h3>
 <div class="grid-container">
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/sol-y-miseria.jpeg" alt="Afiche del taller — Sol &amp; Miseria. El tamaño del estímulo, febrero 2027"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/esto-no-esta-pasando.jpg" alt="Afiche del taller — Esto no está pasando, septiembre 2026"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/escandalo-diversion.jpeg" alt="Afiche del taller — Escándalo &amp; diversión. Taller sónico de montaña"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/ballena-luminosa-mayo.jpg" alt="Afiche del taller — La ballena luminosa, mayo"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/ballena-luminosa-febrero.jpeg" alt="Afiche del taller — La ballena luminosa, febrero"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/pasion-posibilidades.jpg" alt="Afiche del taller — La pasión de las posibilidades. Viaje al fin de la escucha, MALBA"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/600-anos.png" alt="Afiche del taller — 600 años en tres lunes"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/natures-of-fun.jpeg" alt="Afiche del taller — Natures of Fun: Sonic Meditation Creative Writing"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/basta-de-experimentar.png" alt="Afiche del taller — Basta de experimentar"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/que-quien-como.jpeg" alt="Afiche del taller — Qué, quién, cómo. Una novela en tres días"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/labyrinthes.jpeg" alt="Afiche del taller — Labyrinthes: mode d’emploi"/>
+<img loading="lazy" class="grid-item" src="images/Pasados/recientes/arte-destruccion.png" alt="Afiche del taller — Sobre el arte de la destrucción"/>
 <img loading="lazy" class="grid-item" src="images/Pasados/rico1.jpeg"/>
 <img loading="lazy" class="grid-item" src="images/Pasados/2 CUADRADO IOSI.jpg"/>
 <img loading="lazy" class="grid-item" src="images/Pasados/2016-mc-flyers-workshop-havilio.gif"/>
@@ -216,6 +228,7 @@
     gridItems.forEach(item => {
         item.addEventListener('click', function() {
             fullscreenImg.src = this.src;
+            fullscreenImg.alt = this.alt;
             fullscreenDiv.style.display = 'flex';
         });
     });

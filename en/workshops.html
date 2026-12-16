@@ -183,8 +183,20 @@
                 <a href="mailto:iosihavilio@gmail.com?subject=Fresh%20Tasty%20and%20Cheap%20workshop%20enquiry"><button class="consultar-btn">ENQUIRE</button></a>
             </div> -->
 </div>
-<h3 class="book-title">PAST</h3>
+<h3 id="past" class="book-title">PAST</h3>
 <div class="grid-container">
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/sol-y-miseria.jpeg" alt="Workshop flyer — Sol &amp; Miseria. The Size of the Stimulus, February 2027"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/esto-no-esta-pasando.jpg" alt="Workshop flyer — This Is Not Happening, September 2026"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/escandalo-diversion.jpeg" alt="Workshop flyer — Scandal &amp; Fun. A Sonic Mountain Workshop"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/ballena-luminosa-mayo.jpg" alt="Workshop flyer — The Luminous Whale, May"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/ballena-luminosa-febrero.jpeg" alt="Workshop flyer — The Luminous Whale, February"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/pasion-posibilidades.jpg" alt="Workshop flyer — The Passion of Possibilities. Journey to the End of Listening, MALBA"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/600-anos.png" alt="Workshop flyer — 600 Years in Three Mondays"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/natures-of-fun.jpeg" alt="Workshop flyer — Natures of Fun: Sonic Meditation Creative Writing"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/basta-de-experimentar.png" alt="Workshop flyer — Enough Experimenting"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/que-quien-como.jpeg" alt="Workshop flyer — What, Who, How. A Novel in Three Days"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/labyrinthes.jpeg" alt="Workshop flyer — Labyrinths: A User’s Guide"/>
+<img loading="lazy" class="grid-item" src="../images/Pasados/recientes/arte-destruccion.png" alt="Workshop flyer — On the Art of Destruction"/>
 <img loading="lazy" class="grid-item" src="../images/Pasados/rico1.jpeg"/>
 <img loading="lazy" class="grid-item" src="../images/Pasados/2 CUADRADO IOSI.jpg"/>
 <img loading="lazy" class="grid-item" src="../images/Pasados/2016-mc-flyers-workshop-havilio.gif"/>
@@ -218,6 +230,7 @@
     gridItems.forEach(item => {
         item.addEventListener('click', function() {
             fullscreenImg.src = this.src;
+            fullscreenImg.alt = this.alt;
             fullscreenDiv.style.display = 'flex';
         });
     });
