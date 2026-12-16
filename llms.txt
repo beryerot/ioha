@@ -6,7 +6,7 @@
 
 - [Iosi Havilio | Escritor, artista plástico y docente](https://beryerot.github.io/ioha/): Libros, muestras y talleres de escritura de Iosi Havilio, autor de Opendoor, Paraísos y Pequeña flor. Consultá su biografía y explorá su obra.
 - [Biografía de Iosi Havilio | Literatura y arte](https://beryerot.github.io/ioha/bio.html): Iosi Havilio nació en Buenos Aires en 1974. Conocé su trayectoria como escritor, artista plástico y docente, sus novelas, traducciones y exposiciones.
-- [Libros de Iosi Havilio | Novelas, ediciones y crítica](https://beryerot.github.io/ioha/libros.html): Explorá ocho novelas de Iosi Havilio, de Opendoor a Buuuh!, con sinopsis, tapas, ediciones, reseñas y enlaces a entrevistas y críticas.
+- [Libros de Iosi Havilio | Novelas, ediciones y crítica](https://beryerot.github.io/ioha/libros.html): Explorá nueve novelas de Iosi Havilio, de Opendoor a Misiones, con sinopsis, tapas, ediciones, reseñas y enlaces a entrevistas y críticas.
   - [Opendoor](https://beryerot.github.io/ioha/libros.html#opendoor)
   - [Estocolmo](https://beryerot.github.io/ioha/libros.html#estocolmo)
   - [Paraísos](https://beryerot.github.io/ioha/libros.html#paraisos)
@@ -15,6 +15,7 @@
   - [Jacki o la Internet profunda](https://beryerot.github.io/ioha/libros.html#jacki-o-la-internet-profunda)
   - [Vuelta y vuelta](https://beryerot.github.io/ioha/libros.html#vuelta-y-vuelta)
   - [Buuuh!](https://beryerot.github.io/ioha/libros.html#buuuh) — La uÑa RoTa (2026), Entropía (2023)
+  - [Misiones](https://beryerot.github.io/ioha/libros.html#misiones) — Blatt & Ríos (2025). Ilustraciones de Javier Torres.
 - [Arte y muestras de Iosi Havilio | Libros intervenidos](https://beryerot.github.io/ioha/cosas.html): Obras y textos de Iosi Havilio sobre libros intervenidos y escritura asémica. Imágenes de su muestra en el Centro Cultural Borges y de Axémicas.
 - [Talleres de escritura de Iosi Havilio | Horarios y consultas](https://beryerot.github.io/ioha/talleres.html): Taller de obra Sin Tiempo con Iosi Havilio. Consultá la modalidad por Google Meet, los horarios de Buenos Aires, el contacto y el archivo de talleres.
 
@@ -22,7 +23,7 @@
 
 - [Iosi Havilio | Writer, visual artist and teacher](https://beryerot.github.io/ioha/en/): Explore the books, exhibitions and writing workshops of Iosi Havilio, author of Opendoor, Paraísos and Pequeña flor. Read his biography and discover his work.
 - [Iosi Havilio biography | Literature and visual art](https://beryerot.github.io/ioha/en/bio.html): Born in Buenos Aires in 1974, Iosi Havilio is a writer, visual artist and teacher. Read about his novels, translations, exhibitions and teaching.
-- [Books by Iosi Havilio | Novels, editions and reviews](https://beryerot.github.io/ioha/en/books.html): Explore eight novels by Iosi Havilio, from Opendoor to Buuuh!, with plot summaries, cover art, editions, reviews and interviews.
+- [Books by Iosi Havilio | Novels, editions and reviews](https://beryerot.github.io/ioha/en/books.html): Explore nine novels by Iosi Havilio, from Opendoor to Misiones, with plot summaries, cover art, editions, reviews and interviews.
   - [Opendoor](https://beryerot.github.io/ioha/en/books.html#opendoor)
   - [Estocolmo](https://beryerot.github.io/ioha/en/books.html#estocolmo)
   - [Paraísos](https://beryerot.github.io/ioha/en/books.html#paraisos)
@@ -31,5 +32,6 @@
   - [Jacki o la Internet profunda](https://beryerot.github.io/ioha/en/books.html#jacki-o-la-internet-profunda)
   - [Vuelta y vuelta](https://beryerot.github.io/ioha/en/books.html#vuelta-y-vuelta)
   - [Buuuh!](https://beryerot.github.io/ioha/en/books.html#buuuh) — La uÑa RoTa (2026), Entropía (2023)
+  - [Misiones](https://beryerot.github.io/ioha/en/books.html#misiones) — Blatt & Ríos (2025). Illustrations by Javier Torres.
 - [Iosi Havilio | Visual art, altered books and exhibitions](https://beryerot.github.io/ioha/en/things.html): Explore Iosi Havilio’s altered books and asemic writing through images, essays and artwork details from his Centro Cultural Borges exhibition and Axémicas.
 - [Writing workshops with Iosi Havilio | Schedule and enquiries](https://beryerot.github.io/ioha/en/workshops.html): Find out about Iosi Havilio’s Timeless writing workshop on Google Meet, meeting times in Buenos Aires, email enquiries and past workshops.
