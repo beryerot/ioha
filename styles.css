@@ -487,3 +487,23 @@ canvas {
     }
 
   }
+
+#misiones + .book-info > div {
+    min-width: 0;
+}
+.misiones-gallery {
+    display: grid;
+    width: 0;
+    min-width: 100%;
+    grid-template-columns: repeat(9, minmax(86px, 1fr));
+    gap: 5px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+.misiones-gallery img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    background: white;
+    cursor: zoom-in;
+}
