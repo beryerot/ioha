@@ -495,7 +495,7 @@ canvas {
     display: grid;
     width: 0;
     min-width: 100%;
-    grid-template-columns: repeat(9, minmax(120px, 1fr));
+    grid-template-columns: repeat(9, 175px);
     gap: 5px;
     overflow-x: auto;
     padding-bottom: 5px;
@@ -514,8 +514,12 @@ canvas {
     margin-right: 0;
     cursor: zoom-in;
 }
-@media (min-width: 1200px) {
-    #misiones + .book-info figure {
-        margin-inline: -264px 0;
+@media (min-width: 768px) {
+    .misiones-gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+    #misiones + .book-info .tapas-ediciones {
+        width: 420px;
     }
 }
